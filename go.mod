@@ -1,6 +1,6 @@
 module github.com/sora4222/image-label-application
 
-go 1.22
+go 1.25.0
 
 require gioui.org v0.6.0
 
@@ -10,7 +10,7 @@ require (
 	github.com/go-text/typesetting v0.1.1 // indirect
 	golang.org/x/exp v0.0.0-20240604190554-fc45aab8b7f8 // indirect
 	golang.org/x/exp/shiny v0.0.0-20240604190554-fc45aab8b7f8 // indirect
-	golang.org/x/image v0.17.0 // indirect
+	golang.org/x/image v0.41.0 // indirect
 	golang.org/x/sys v0.21.0 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
